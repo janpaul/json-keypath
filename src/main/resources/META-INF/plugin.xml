@@ -19,7 +19,9 @@
                 text="Go to JSON Keypath..."
                 description="Navigate to a JSON element by keypath">
             <add-to-group group-id="GoToMenu" anchor="last"/>
-            <keyboard-shortcut keymap="$default" first-keystroke="ctrl shift K"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="control alt shift Y"/>
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="shift meta J" replace-all="true"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="shift meta J" replace-all="true"/>
         </action>
         <action
                 id="JsonKeypath.NavigateInAnotherFile"

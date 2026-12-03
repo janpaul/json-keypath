@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.1.8] - 2026-12-03
+### Changed
+- Set the keypath navigation shortcut to Command+Shift+J on macOS and Ctrl+Alt+Shift+Y on Windows/Linux
+
 ## [1.1.7] - 2026-12-03
 ### Changed
 - Replace a deprecated file-picker renderer factory scheduled for removal
