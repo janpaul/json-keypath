@@ -6,6 +6,8 @@
 
 Navigate deeply nested JSON files with ease using dot-separated keypaths.
 
+Requires IntelliJ Platform 2026.3 or later.
+
 <!-- Plugin description -->
 Navigate to any element in a JSON file using a dot-separated keypath like `foo.bar.baz` — think XPath, but for JSON.
 

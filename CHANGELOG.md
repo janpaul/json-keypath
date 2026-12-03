@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-03
+### Changed
+- Updated the minimum supported IntelliJ Platform version to 2026.3
+
 ## [1.0.0] - 2026-03-09
 ### Changed
 - First stable release following successful private beta
