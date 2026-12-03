@@ -4,11 +4,13 @@
 
 ## [Unreleased]
 
-### Added
-- Navigate to the closest existing parent when a keypath is missing in the target JSON file
+## [1.1.5] - 2026-12-03
+### Changed
+- Remove unused template files and the deprecated DynamicBundle constructor usage
 
 ## [1.1.4] - 2026-12-03
 ### Added
+- Navigate to the closest existing parent when a keypath is missing in the target JSON file
 - Navigate to the same keypath in another JSON file, such as a translation for a different language
 
 ## [1.1.3] - 2026-12-03
