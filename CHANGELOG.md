@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.1.6] - 2026-12-03
+### Changed
+- Correct Marketplace badge links and clarify navigation and status bar behavior in the documentation
+
 ## [1.1.5] - 2026-12-03
 ### Changed
 - Remove unused template files and the deprecated DynamicBundle constructor usage
