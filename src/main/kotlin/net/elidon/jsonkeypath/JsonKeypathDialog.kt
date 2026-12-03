@@ -3,6 +3,7 @@ package net.elidon.jsonkeypath
 import com.intellij.json.psi.JsonArray
 import com.intellij.json.psi.JsonFile
 import com.intellij.json.psi.JsonObject
+import com.intellij.openapi.ide.CopyPasteManager
 import com.intellij.openapi.editor.Editor
 import com.intellij.openapi.editor.ScrollType
 import com.intellij.openapi.ui.DialogWrapper
@@ -11,12 +12,15 @@ import com.intellij.ui.components.JBScrollPane
 import com.intellij.ui.components.JBTextField
 import java.awt.BorderLayout
 import java.awt.Dimension
+import java.awt.datatransfer.StringSelection
 import java.awt.event.KeyAdapter
 import java.awt.event.KeyEvent
 import java.awt.event.MouseAdapter
 import java.awt.event.MouseEvent
 import javax.swing.DefaultListModel
+import javax.swing.JButton
 import javax.swing.JComponent
+import javax.swing.JLabel
 import javax.swing.JPanel
 import javax.swing.ListSelectionModel
 import javax.swing.event.DocumentEvent
@@ -33,6 +37,8 @@ class JsonKeypathDialog(
     private val listModel = DefaultListModel<KeypathListItem>()
     private val list = JBList(listModel)
     private val searchField = JBTextField()
+    private val copyButton = JButton("Copy Keypath")
+    private val copyStatus = JLabel(" ")
 
     data class KeypathEntry(val keypath: String, val offset: Int)
 
@@ -61,6 +67,23 @@ class JsonKeypathDialog(
 
         val scrollPane = JBScrollPane(list)
         panel.add(scrollPane, BorderLayout.CENTER)
+
+        copyButton.isEnabled = list.selectedValue != null
+        copyButton.addActionListener {
+            val selected = list.selectedValue
+            if (selected != null) {
+                CopyPasteManager.getInstance().setContents(StringSelection(selected.keypath))
+                copyStatus.text = "Copied"
+            }
+        }
+        list.addListSelectionListener {
+            copyButton.isEnabled = list.selectedValue != null
+            copyStatus.text = " "
+        }
+        val copyPanel = JPanel(BorderLayout(8, 0))
+        copyPanel.add(copyButton, BorderLayout.WEST)
+        copyPanel.add(copyStatus, BorderLayout.CENTER)
+        panel.add(copyPanel, BorderLayout.SOUTH)
 
         // Live filter while typing
         searchField.document.addDocumentListener(object : DocumentListener {

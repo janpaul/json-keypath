@@ -18,7 +18,7 @@ Navigate to any element in a JSON file using a dot-separated keypath like `foo.b
 - **Array support** — navigate into arrays, including nested and top-level arrays, using numeric indices, e.g. `foo.items.0.name`
 - **Keys with dots** — escape dots and backslashes in property names: `first\.name` refers to the key `first.name`, and `a\\b` to the key `a\b`
 - **Status bar widget** — shows the keypath of the element under your cursor at all times
-- **Copy to clipboard** — click the status bar widget to copy the current keypath to your clipboard
+- **Copy to clipboard** — click the status bar widget to copy the current keypath, or select a keypath in the dialog and click **Copy Keypath**
 - **History** — the dialog remembers your last 10 navigations
 
 <!-- Plugin description end -->

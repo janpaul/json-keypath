@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-03
+### Added
+- Copy the selected keypath directly from the navigation dialog
+
 ## [1.1.2] - 2026-12-03
 ### Added
 - Escape dots and backslashes in property names to distinguish them from keypath separators
