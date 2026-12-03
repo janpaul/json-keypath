@@ -1,0 +1,4524 @@
+{
+  "dataset": {
+    "name": "Synthetic nested sample",
+    "description": "Randomly generated fictional records for JSON keypath navigation.",
+    "version": 1,
+    "metadata": {
+      "generated": "synthetic",
+      "recordCount": 50,
+      "languages": [
+        "en",
+        "nl",
+        "fr"
+      ],
+      "features": {
+        "arrays": true,
+        "nestedObjects": true,
+        "nullValues": true,
+        "dotted.keys": true
+      }
+    },
+    "records": [
+      {
+        "id": "item-0001",
+        "name": "Indigo Breeze 1",
+        "active": false,
+        "metadata": {
+          "region": "west",
+          "category": "delta",
+          "rating": 2.44,
+          "tags": [
+            "fern",
+            "violet",
+            "silver",
+            "amber"
+          ],
+          "display.name": "breeze indigo"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 3,
+            "maximum": 286,
+            "thresholds": [
+              0.546,
+              0.205,
+              0.457
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-036",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-092",
+            "details": {
+              "note": "Cedar amber observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-049",
+            "details": {
+              "note": "Delta violet observation",
+              "changes": [
+                "settings",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 29815,
+          "conversion": 0.6732,
+          "series": [
+            [
+              24,
+              6,
+              92,
+              35
+            ],
+            [
+              100,
+              75,
+              61,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0002",
+        "name": "Amber Glimmer 2",
+        "active": true,
+        "metadata": {
+          "region": "central",
+          "category": "breeze",
+          "rating": 1.38,
+          "tags": [
+            "indigo",
+            "silver",
+            "delta",
+            "echo"
+          ],
+          "display.name": "glimmer amber"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 168,
+            "thresholds": [
+              0.722,
+              0.645,
+              0.546
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-040",
+            "details": {
+              "note": "Cedar coral observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-069",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-035",
+            "details": {
+              "note": "Alpha indigo observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 41158,
+          "conversion": 0.365,
+          "series": [
+            [
+              79,
+              72,
+              41,
+              83
+            ],
+            [
+              54,
+              87,
+              49,
+              92
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0003",
+        "name": "Coral Fern 3",
+        "active": false,
+        "metadata": {
+          "region": "west",
+          "category": "alpha",
+          "rating": 2.37,
+          "tags": [
+            "alpha",
+            "silver",
+            "harbor",
+            "fern"
+          ],
+          "display.name": "fern coral"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 8,
+            "maximum": 53,
+            "thresholds": [
+              0.514,
+              0.378,
+              0.758
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-006",
+            "details": {
+              "note": "Fern coral observation",
+              "changes": [
+                "rating",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-061",
+            "details": {
+              "note": "Glimmer silver observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-074",
+            "details": {
+              "note": "Fern teal observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 16304,
+          "conversion": 0.1265,
+          "series": [
+            [
+              33,
+              29,
+              18,
+              62
+            ],
+            [
+              69,
+              19,
+              79,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0004",
+        "name": "Indigo Breeze 4",
+        "active": false,
+        "metadata": {
+          "region": "east",
+          "category": "cedar",
+          "rating": 4.32,
+          "tags": [
+            "teal",
+            "harbor",
+            "fern",
+            "indigo"
+          ],
+          "display.name": "breeze indigo"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 5,
+            "maximum": 69,
+            "thresholds": [
+              0.394,
+              0.946,
+              0.275
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-069",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-091",
+            "details": {
+              "note": "Breeze amber observation",
+              "changes": [
+                "rating",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-074",
+            "details": {
+              "note": "Glimmer teal observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 37856,
+          "conversion": 0.863,
+          "series": [
+            [
+              90,
+              49,
+              72,
+              90
+            ],
+            [
+              86,
+              3,
+              14,
+              87
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0005",
+        "name": "Teal Echo 5",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "harbor",
+          "rating": 2.33,
+          "tags": [
+            "alpha",
+            "teal",
+            "coral",
+            "fern"
+          ],
+          "display.name": "echo teal"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 0,
+            "maximum": 358,
+            "thresholds": [
+              0.523,
+              0.701,
+              0.166
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-040",
+            "details": {
+              "note": "Alpha amber observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-094",
+            "details": {
+              "note": "Alpha silver observation",
+              "changes": [
+                "tags",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-008",
+            "details": {
+              "note": "Echo indigo observation",
+              "changes": [
+                "tags",
+                "settings"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 82195,
+          "conversion": 0.6871,
+          "series": [
+            [
+              84,
+              63,
+              54,
+              7
+            ],
+            [
+              69,
+              53,
+              82,
+              61
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0006",
+        "name": "Violet Harbor 6",
+        "active": false,
+        "metadata": {
+          "region": "north",
+          "category": "delta",
+          "rating": 4.19,
+          "tags": [
+            "fern",
+            "glimmer",
+            "echo",
+            "violet"
+          ],
+          "display.name": "harbor violet"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 6,
+            "maximum": 72,
+            "thresholds": [
+              0.517,
+              0.649,
+              0.807
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-058",
+            "details": {
+              "note": "Cedar amber observation",
+              "changes": [
+                "name",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-057",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-037",
+            "details": {
+              "note": "Fern indigo observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 92016,
+          "conversion": 0.1798,
+          "series": [
+            [
+              16,
+              58,
+              50,
+              44
+            ],
+            [
+              4,
+              44,
+              29,
+              84
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0007",
+        "name": "Silver Delta 7",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "cedar",
+          "rating": 4.35,
+          "tags": [
+            "glimmer",
+            "echo",
+            "breeze",
+            "amber"
+          ],
+          "display.name": "delta silver"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 5,
+            "maximum": 484,
+            "thresholds": [
+              0.753,
+              0.562,
+              0.229
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-097",
+            "details": {
+              "note": "Fern coral observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-084",
+            "details": {
+              "note": "Breeze amber observation",
+              "changes": [
+                "status",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-072",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 59224,
+          "conversion": 0.0637,
+          "series": [
+            [
+              2,
+              47,
+              98,
+              99
+            ],
+            [
+              94,
+              85,
+              33,
+              52
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0008",
+        "name": "Coral Breeze 8",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "echo",
+          "rating": 3.63,
+          "tags": [
+            "alpha",
+            "teal",
+            "silver",
+            "breeze"
+          ],
+          "display.name": "breeze coral"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 100,
+            "thresholds": [
+              0.859,
+              0.948,
+              0.329
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-085",
+            "details": {
+              "note": "Breeze violet observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-099",
+            "details": {
+              "note": "Alpha indigo observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-097",
+            "details": {
+              "note": "Alpha indigo observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 3956,
+          "conversion": 0.587,
+          "series": [
+            [
+              39,
+              86,
+              71,
+              98
+            ],
+            [
+              36,
+              66,
+              80,
+              90
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0009",
+        "name": "Teal Cedar 9",
+        "active": true,
+        "metadata": {
+          "region": "central",
+          "category": "delta",
+          "rating": 4.59,
+          "tags": [
+            "breeze",
+            "harbor",
+            "coral",
+            "alpha"
+          ],
+          "display.name": "cedar teal"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 57,
+            "thresholds": [
+              0.469,
+              0.516,
+              0.406
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-083",
+            "details": {
+              "note": "Cedar teal observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-083",
+            "details": {
+              "note": "Fern teal observation",
+              "changes": [
+                "rating",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-043",
+            "details": {
+              "note": "Delta teal observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 80105,
+          "conversion": 0.1896,
+          "series": [
+            [
+              37,
+              77,
+              41,
+              86
+            ],
+            [
+              55,
+              27,
+              2,
+              75
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0010",
+        "name": "Coral Harbor 10",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "glimmer",
+          "rating": 3.26,
+          "tags": [
+            "amber",
+            "delta",
+            "teal",
+            "silver"
+          ],
+          "display.name": "harbor coral"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 0,
+            "maximum": 134,
+            "thresholds": [
+              0.011,
+              0.696,
+              0.938
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-006",
+            "details": {
+              "note": "Echo teal observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-082",
+            "details": {
+              "note": "Fern silver observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-062",
+            "details": {
+              "note": "Fern teal observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 4725,
+          "conversion": 0.5601,
+          "series": [
+            [
+              45,
+              98,
+              75,
+              81
+            ],
+            [
+              7,
+              17,
+              37,
+              63
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0011",
+        "name": "Coral Glimmer 11",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "delta",
+          "rating": 2.23,
+          "tags": [
+            "harbor",
+            "indigo",
+            "delta",
+            "fern"
+          ],
+          "display.name": "glimmer coral"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 4,
+            "maximum": 244,
+            "thresholds": [
+              0.292,
+              0.194,
+              0.112
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-008",
+            "details": {
+              "note": "Cedar indigo observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-056",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-014",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 1011,
+          "conversion": 0.2996,
+          "series": [
+            [
+              2,
+              35,
+              14,
+              34
+            ],
+            [
+              67,
+              5,
+              34,
+              48
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0012",
+        "name": "Coral Alpha 12",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "delta",
+          "rating": 3.62,
+          "tags": [
+            "alpha",
+            "coral",
+            "indigo",
+            "amber"
+          ],
+          "display.name": "alpha coral"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 9,
+            "maximum": 356,
+            "thresholds": [
+              0.058,
+              0.904,
+              0.287
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-059",
+            "details": {
+              "note": "Harbor coral observation",
+              "changes": [
+                "name",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-058",
+            "details": {
+              "note": "Glimmer silver observation",
+              "changes": [
+                "name",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-023",
+            "details": {
+              "note": "Delta coral observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 27474,
+          "conversion": 0.3429,
+          "series": [
+            [
+              16,
+              11,
+              48,
+              31
+            ],
+            [
+              44,
+              67,
+              54,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0013",
+        "name": "Amber Fern 13",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "cedar",
+          "rating": 3.7,
+          "tags": [
+            "violet",
+            "harbor",
+            "breeze",
+            "delta"
+          ],
+          "display.name": "fern amber"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 8,
+            "maximum": 316,
+            "thresholds": [
+              0.97,
+              0.833,
+              0.057
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-022",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-086",
+            "details": {
+              "note": "Alpha coral observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-062",
+            "details": {
+              "note": "Echo violet observation",
+              "changes": [
+                "rating",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 5587,
+          "conversion": 0.4033,
+          "series": [
+            [
+              69,
+              68,
+              73,
+              85
+            ],
+            [
+              85,
+              96,
+              26,
+              71
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0014",
+        "name": "Amber Breeze 14",
+        "active": false,
+        "metadata": {
+          "region": "north",
+          "category": "glimmer",
+          "rating": 2.23,
+          "tags": [
+            "teal",
+            "silver",
+            "alpha",
+            "amber"
+          ],
+          "display.name": "breeze amber"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 7,
+            "maximum": 185,
+            "thresholds": [
+              0.806,
+              0.695,
+              0.18
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-044",
+            "details": {
+              "note": "Breeze amber observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-057",
+            "details": {
+              "note": "Alpha coral observation",
+              "changes": [
+                "settings",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-085",
+            "details": {
+              "note": "Alpha amber observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 41594,
+          "conversion": 0.3462,
+          "series": [
+            [
+              5,
+              80,
+              56,
+              22
+            ],
+            [
+              28,
+              54,
+              4,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0015",
+        "name": "Indigo Echo 15",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "cedar",
+          "rating": 3.36,
+          "tags": [
+            "echo",
+            "alpha",
+            "silver",
+            "breeze"
+          ],
+          "display.name": "echo indigo"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 494,
+            "thresholds": [
+              0.233,
+              0.497,
+              0.907
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-028",
+            "details": {
+              "note": "Cedar silver observation",
+              "changes": [
+                "tags",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-045",
+            "details": {
+              "note": "Fern coral observation",
+              "changes": [
+                "status",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-002",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "name",
+                "settings"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 66995,
+          "conversion": 0.9343,
+          "series": [
+            [
+              57,
+              27,
+              18,
+              23
+            ],
+            [
+              8,
+              13,
+              29,
+              98
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0016",
+        "name": "Coral Breeze 16",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "echo",
+          "rating": 3.26,
+          "tags": [
+            "glimmer",
+            "violet",
+            "delta",
+            "amber"
+          ],
+          "display.name": "breeze coral"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 4,
+            "maximum": 422,
+            "thresholds": [
+              0.899,
+              0.398,
+              0.062
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-002",
+            "details": {
+              "note": "Glimmer coral observation",
+              "changes": [
+                "settings",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-035",
+            "details": {
+              "note": "Echo indigo observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-077",
+            "details": {
+              "note": "Delta indigo observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 97871,
+          "conversion": 0.4577,
+          "series": [
+            [
+              67,
+              8,
+              25,
+              13
+            ],
+            [
+              22,
+              39,
+              79,
+              42
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0017",
+        "name": "Violet Alpha 17",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "cedar",
+          "rating": 4.27,
+          "tags": [
+            "violet",
+            "silver",
+            "breeze",
+            "echo"
+          ],
+          "display.name": "alpha violet"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 5,
+            "maximum": 136,
+            "thresholds": [
+              0.01,
+              0.012,
+              0.308
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-088",
+            "details": {
+              "note": "Cedar amber observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-016",
+            "details": {
+              "note": "Harbor teal observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-043",
+            "details": {
+              "note": "Echo coral observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 46948,
+          "conversion": 0.1947,
+          "series": [
+            [
+              56,
+              100,
+              55,
+              47
+            ],
+            [
+              84,
+              79,
+              31,
+              70
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0018",
+        "name": "Violet Fern 18",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "breeze",
+          "rating": 4.71,
+          "tags": [
+            "harbor",
+            "teal",
+            "indigo",
+            "breeze"
+          ],
+          "display.name": "fern violet"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 0,
+            "maximum": 353,
+            "thresholds": [
+              0.367,
+              0.84,
+              0.47
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-051",
+            "details": {
+              "note": "Harbor teal observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-090",
+            "details": {
+              "note": "Cedar violet observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-026",
+            "details": {
+              "note": "Breeze amber observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 9965,
+          "conversion": 0.4388,
+          "series": [
+            [
+              5,
+              0,
+              20,
+              12
+            ],
+            [
+              87,
+              99,
+              16,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0019",
+        "name": "Coral Delta 19",
+        "active": false,
+        "metadata": {
+          "region": "east",
+          "category": "cedar",
+          "rating": 1.44,
+          "tags": [
+            "glimmer",
+            "delta",
+            "cedar",
+            "teal"
+          ],
+          "display.name": "delta coral"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 279,
+            "thresholds": [
+              0.584,
+              0.548,
+              0.063
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-001",
+            "details": {
+              "note": "Alpha violet observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-004",
+            "details": {
+              "note": "Harbor coral observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-036",
+            "details": {
+              "note": "Echo silver observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 68621,
+          "conversion": 0.8887,
+          "series": [
+            [
+              22,
+              83,
+              61,
+              62
+            ],
+            [
+              31,
+              34,
+              76,
+              59
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0020",
+        "name": "Silver Cedar 20",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "alpha",
+          "rating": 4.25,
+          "tags": [
+            "echo",
+            "coral",
+            "harbor",
+            "teal"
+          ],
+          "display.name": "cedar silver"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 223,
+            "thresholds": [
+              0.736,
+              0.017,
+              0.948
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-054",
+            "details": {
+              "note": "Harbor violet observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-045",
+            "details": {
+              "note": "Alpha coral observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-089",
+            "details": {
+              "note": "Alpha coral observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 56032,
+          "conversion": 0.9894,
+          "series": [
+            [
+              11,
+              71,
+              40,
+              24
+            ],
+            [
+              63,
+              64,
+              60,
+              72
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0021",
+        "name": "Indigo Alpha 21",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "breeze",
+          "rating": 1.76,
+          "tags": [
+            "coral",
+            "breeze",
+            "violet",
+            "silver"
+          ],
+          "display.name": "alpha indigo"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 469,
+            "thresholds": [
+              0.217,
+              0.419,
+              0.179
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-051",
+            "details": {
+              "note": "Delta amber observation",
+              "changes": [
+                "name",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-077",
+            "details": {
+              "note": "Echo violet observation",
+              "changes": [
+                "rating",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-030",
+            "details": {
+              "note": "Harbor coral observation",
+              "changes": [
+                "rating",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 84462,
+          "conversion": 0.6812,
+          "series": [
+            [
+              6,
+              74,
+              4,
+              33
+            ],
+            [
+              9,
+              76,
+              39,
+              93
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0022",
+        "name": "Amber Harbor 22",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "breeze",
+          "rating": 2.74,
+          "tags": [
+            "silver",
+            "breeze",
+            "alpha",
+            "harbor"
+          ],
+          "display.name": "harbor amber"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 7,
+            "maximum": 281,
+            "thresholds": [
+              0.825,
+              0.389,
+              0.652
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-080",
+            "details": {
+              "note": "Echo silver observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-080",
+            "details": {
+              "note": "Cedar silver observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-040",
+            "details": {
+              "note": "Breeze indigo observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 47242,
+          "conversion": 0.647,
+          "series": [
+            [
+              87,
+              50,
+              11,
+              75
+            ],
+            [
+              72,
+              49,
+              75,
+              55
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0023",
+        "name": "Indigo Delta 23",
+        "active": true,
+        "metadata": {
+          "region": "central",
+          "category": "alpha",
+          "rating": 2.08,
+          "tags": [
+            "amber",
+            "alpha",
+            "glimmer",
+            "indigo"
+          ],
+          "display.name": "delta indigo"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 1,
+            "maximum": 66,
+            "thresholds": [
+              0.716,
+              0.907,
+              0.513
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-019",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-018",
+            "details": {
+              "note": "Glimmer coral observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-030",
+            "details": {
+              "note": "Breeze teal observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 64149,
+          "conversion": 0.8226,
+          "series": [
+            [
+              3,
+              76,
+              88,
+              10
+            ],
+            [
+              8,
+              55,
+              69,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0024",
+        "name": "Amber Harbor 24",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "glimmer",
+          "rating": 1.52,
+          "tags": [
+            "silver",
+            "violet",
+            "teal",
+            "cedar"
+          ],
+          "display.name": "harbor amber"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 7,
+            "maximum": 444,
+            "thresholds": [
+              0.267,
+              0.937,
+              0.883
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-080",
+            "details": {
+              "note": "Harbor amber observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-060",
+            "details": {
+              "note": "Echo indigo observation",
+              "changes": [
+                "rating",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-094",
+            "details": {
+              "note": "Delta indigo observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 82782,
+          "conversion": 0.827,
+          "series": [
+            [
+              43,
+              82,
+              46,
+              22
+            ],
+            [
+              71,
+              9,
+              12,
+              69
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0025",
+        "name": "Violet Fern 25",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "echo",
+          "rating": 1.18,
+          "tags": [
+            "glimmer",
+            "cedar",
+            "delta",
+            "echo"
+          ],
+          "display.name": "fern violet"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 4,
+            "maximum": 338,
+            "thresholds": [
+              0.378,
+              0.875,
+              0.302
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-080",
+            "details": {
+              "note": "Cedar violet observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-080",
+            "details": {
+              "note": "Delta indigo observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-027",
+            "details": {
+              "note": "Echo coral observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 76051,
+          "conversion": 0.5812,
+          "series": [
+            [
+              34,
+              23,
+              51,
+              10
+            ],
+            [
+              99,
+              76,
+              47,
+              28
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0026",
+        "name": "Teal Fern 26",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "harbor",
+          "rating": 3.07,
+          "tags": [
+            "delta",
+            "coral",
+            "indigo",
+            "alpha"
+          ],
+          "display.name": "fern teal"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 8,
+            "maximum": 219,
+            "thresholds": [
+              0.377,
+              0.873,
+              0.447
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-053",
+            "details": {
+              "note": "Echo indigo observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-052",
+            "details": {
+              "note": "Cedar amber observation",
+              "changes": [
+                "name",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-029",
+            "details": {
+              "note": "Cedar indigo observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 23088,
+          "conversion": 0.0714,
+          "series": [
+            [
+              29,
+              28,
+              22,
+              69
+            ],
+            [
+              74,
+              77,
+              19,
+              53
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0027",
+        "name": "Amber Harbor 27",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "alpha",
+          "rating": 4.27,
+          "tags": [
+            "harbor",
+            "coral",
+            "glimmer",
+            "silver"
+          ],
+          "display.name": "harbor amber"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 4,
+            "maximum": 458,
+            "thresholds": [
+              0.863,
+              0.543,
+              0.099
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-001",
+            "details": {
+              "note": "Glimmer indigo observation",
+              "changes": [
+                "status",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-038",
+            "details": {
+              "note": "Alpha amber observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-038",
+            "details": {
+              "note": "Delta silver observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 86731,
+          "conversion": 0.4694,
+          "series": [
+            [
+              49,
+              22,
+              68,
+              85
+            ],
+            [
+              68,
+              13,
+              64,
+              24
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0028",
+        "name": "Violet Alpha 28",
+        "active": false,
+        "metadata": {
+          "region": "north",
+          "category": "harbor",
+          "rating": 4.61,
+          "tags": [
+            "violet",
+            "fern",
+            "cedar",
+            "coral"
+          ],
+          "display.name": "alpha violet"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 8,
+            "maximum": 235,
+            "thresholds": [
+              0.811,
+              0.697,
+              0.924
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-017",
+            "details": {
+              "note": "Breeze violet observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-068",
+            "details": {
+              "note": "Fern indigo observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-091",
+            "details": {
+              "note": "Fern indigo observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 79282,
+          "conversion": 0.7767,
+          "series": [
+            [
+              63,
+              33,
+              92,
+              71
+            ],
+            [
+              12,
+              97,
+              54,
+              99
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0029",
+        "name": "Coral Alpha 29",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "breeze",
+          "rating": 3.87,
+          "tags": [
+            "alpha",
+            "cedar",
+            "breeze",
+            "amber"
+          ],
+          "display.name": "alpha coral"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": true,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 3,
+            "maximum": 265,
+            "thresholds": [
+              0.758,
+              0.489,
+              0.212
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-004",
+            "details": {
+              "note": "Alpha violet observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-067",
+            "details": {
+              "note": "Delta silver observation",
+              "changes": [
+                "rating",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-001",
+            "details": {
+              "note": "Echo teal observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 69018,
+          "conversion": 0.5743,
+          "series": [
+            [
+              62,
+              64,
+              88,
+              25
+            ],
+            [
+              7,
+              50,
+              12,
+              29
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0030",
+        "name": "Silver Glimmer 30",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "glimmer",
+          "rating": 2.37,
+          "tags": [
+            "glimmer",
+            "alpha",
+            "delta",
+            "breeze"
+          ],
+          "display.name": "glimmer silver"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 7,
+            "maximum": 69,
+            "thresholds": [
+              0.419,
+              0.302,
+              0.035
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-082",
+            "details": {
+              "note": "Delta amber observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-074",
+            "details": {
+              "note": "Glimmer coral observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-088",
+            "details": {
+              "note": "Alpha amber observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 53838,
+          "conversion": 0.4435,
+          "series": [
+            [
+              55,
+              3,
+              36,
+              48
+            ],
+            [
+              70,
+              52,
+              3,
+              58
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0031",
+        "name": "Indigo Alpha 31",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "harbor",
+          "rating": 2.23,
+          "tags": [
+            "harbor",
+            "coral",
+            "amber",
+            "glimmer"
+          ],
+          "display.name": "alpha indigo"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 443,
+            "thresholds": [
+              0.49,
+              0.808,
+              0.589
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-021",
+            "details": {
+              "note": "Delta teal observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-094",
+            "details": {
+              "note": "Harbor amber observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-024",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "rating",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 29661,
+          "conversion": 0.854,
+          "series": [
+            [
+              54,
+              2,
+              75,
+              48
+            ],
+            [
+              0,
+              61,
+              9,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0032",
+        "name": "Silver Cedar 32",
+        "active": false,
+        "metadata": {
+          "region": "east",
+          "category": "harbor",
+          "rating": 4.39,
+          "tags": [
+            "indigo",
+            "teal",
+            "violet",
+            "harbor"
+          ],
+          "display.name": "cedar silver"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 0,
+            "maximum": 490,
+            "thresholds": [
+              0.277,
+              0.905,
+              0.847
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-022",
+            "details": {
+              "note": "Glimmer violet observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-017",
+            "details": {
+              "note": "Breeze amber observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-050",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 7454,
+          "conversion": 0.3516,
+          "series": [
+            [
+              82,
+              6,
+              28,
+              15
+            ],
+            [
+              80,
+              25,
+              76,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0033",
+        "name": "Teal Glimmer 33",
+        "active": false,
+        "metadata": {
+          "region": "east",
+          "category": "harbor",
+          "rating": 4.77,
+          "tags": [
+            "alpha",
+            "fern",
+            "coral",
+            "glimmer"
+          ],
+          "display.name": "glimmer teal"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 460,
+            "thresholds": [
+              0.008,
+              0.384,
+              0.228
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-030",
+            "details": {
+              "note": "Fern teal observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-058",
+            "details": {
+              "note": "Alpha violet observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-054",
+            "details": {
+              "note": "Breeze violet observation",
+              "changes": [
+                "tags",
+                "settings"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 98768,
+          "conversion": 0.3463,
+          "series": [
+            [
+              17,
+              53,
+              62,
+              25
+            ],
+            [
+              58,
+              34,
+              98,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0034",
+        "name": "Coral Delta 34",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "harbor",
+          "rating": 4.64,
+          "tags": [
+            "breeze",
+            "glimmer",
+            "cedar",
+            "fern"
+          ],
+          "display.name": "delta coral"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 54,
+            "thresholds": [
+              0.116,
+              0.299,
+              0.776
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-015",
+            "details": {
+              "note": "Fern violet observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-034",
+            "details": {
+              "note": "Harbor violet observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-021",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "settings",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 98928,
+          "conversion": 0.4726,
+          "series": [
+            [
+              69,
+              84,
+              47,
+              45
+            ],
+            [
+              56,
+              29,
+              68,
+              21
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0035",
+        "name": "Violet Fern 35",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "echo",
+          "rating": 2.92,
+          "tags": [
+            "teal",
+            "amber",
+            "alpha",
+            "coral"
+          ],
+          "display.name": "fern violet"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 1,
+            "maximum": 352,
+            "thresholds": [
+              0.201,
+              0.872,
+              0.134
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-004",
+            "details": {
+              "note": "Cedar coral observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-077",
+            "details": {
+              "note": "Alpha silver observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-053",
+            "details": {
+              "note": "Echo amber observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 2605,
+          "conversion": 0.91,
+          "series": [
+            [
+              54,
+              68,
+              79,
+              18
+            ],
+            [
+              89,
+              93,
+              66,
+              22
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0036",
+        "name": "Violet Delta 36",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "breeze",
+          "rating": 4.09,
+          "tags": [
+            "fern",
+            "violet",
+            "indigo",
+            "breeze"
+          ],
+          "display.name": "delta violet"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 0,
+            "maximum": 255,
+            "thresholds": [
+              0.319,
+              0.585,
+              0.969
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-012",
+            "details": {
+              "note": "Delta teal observation",
+              "changes": [
+                "rating",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-055",
+            "details": {
+              "note": "Breeze teal observation",
+              "changes": [
+                "name",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-080",
+            "details": {
+              "note": "Breeze violet observation",
+              "changes": [
+                "rating",
+                "settings"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 42800,
+          "conversion": 0.2815,
+          "series": [
+            [
+              64,
+              86,
+              83,
+              13
+            ],
+            [
+              19,
+              100,
+              80,
+              22
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0037",
+        "name": "Amber Alpha 37",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "fern",
+          "rating": 1.8,
+          "tags": [
+            "delta",
+            "indigo",
+            "alpha",
+            "silver"
+          ],
+          "display.name": "alpha amber"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 6,
+            "maximum": 159,
+            "thresholds": [
+              0.081,
+              0.007,
+              0.746
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-008",
+            "details": {
+              "note": "Delta violet observation",
+              "changes": [
+                "status",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-074",
+            "details": {
+              "note": "Cedar coral observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-017",
+            "details": {
+              "note": "Delta teal observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 12705,
+          "conversion": 0.8133,
+          "series": [
+            [
+              34,
+              34,
+              84,
+              27
+            ],
+            [
+              65,
+              61,
+              67,
+              45
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0038",
+        "name": "Coral Cedar 38",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "harbor",
+          "rating": 1.32,
+          "tags": [
+            "glimmer",
+            "alpha",
+            "indigo",
+            "teal"
+          ],
+          "display.name": "cedar coral"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 417,
+            "thresholds": [
+              0.629,
+              0.209,
+              0.218
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-073",
+            "details": {
+              "note": "Echo indigo observation",
+              "changes": [
+                "rating",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-054",
+            "details": {
+              "note": "Glimmer silver observation",
+              "changes": [
+                "status",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-002",
+            "details": {
+              "note": "Breeze coral observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 85346,
+          "conversion": 0.1294,
+          "series": [
+            [
+              94,
+              50,
+              7,
+              17
+            ],
+            [
+              64,
+              82,
+              56,
+              55
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0039",
+        "name": "Teal Harbor 39",
+        "active": true,
+        "metadata": {
+          "region": "west",
+          "category": "cedar",
+          "rating": 2.78,
+          "tags": [
+            "echo",
+            "alpha",
+            "coral",
+            "cedar"
+          ],
+          "display.name": "harbor teal"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 1,
+            "maximum": 481,
+            "thresholds": [
+              0.497,
+              0.686,
+              0.518
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-050",
+            "details": {
+              "note": "Glimmer amber observation",
+              "changes": [
+                "settings",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-062",
+            "details": {
+              "note": "Cedar coral observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-057",
+            "details": {
+              "note": "Glimmer violet observation",
+              "changes": [
+                "name",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 36271,
+          "conversion": 0.6902,
+          "series": [
+            [
+              7,
+              47,
+              85,
+              43
+            ],
+            [
+              63,
+              24,
+              71,
+              67
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0040",
+        "name": "Coral Glimmer 40",
+        "active": true,
+        "metadata": {
+          "region": "central",
+          "category": "echo",
+          "rating": 3.13,
+          "tags": [
+            "delta",
+            "coral",
+            "cedar",
+            "amber"
+          ],
+          "display.name": "glimmer coral"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 4,
+            "maximum": 279,
+            "thresholds": [
+              0.581,
+              0.907,
+              0.291
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-015",
+            "details": {
+              "note": "Breeze coral observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-013",
+            "details": {
+              "note": "Breeze silver observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-085",
+            "details": {
+              "note": "Fern coral observation",
+              "changes": [
+                "name",
+                "settings"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 55181,
+          "conversion": 0.2262,
+          "series": [
+            [
+              14,
+              87,
+              40,
+              65
+            ],
+            [
+              37,
+              68,
+              17,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0041",
+        "name": "Teal Alpha 41",
+        "active": false,
+        "metadata": {
+          "region": "north",
+          "category": "glimmer",
+          "rating": 4.04,
+          "tags": [
+            "amber",
+            "echo",
+            "teal",
+            "breeze"
+          ],
+          "display.name": "alpha teal"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 5,
+            "maximum": 479,
+            "thresholds": [
+              0.034,
+              0.804,
+              0.814
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "reviewed",
+            "actor": "user-047",
+            "details": {
+              "note": "Alpha amber observation",
+              "changes": [
+                "status",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-055",
+            "details": {
+              "note": "Breeze coral observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-018",
+            "details": {
+              "note": "Harbor amber observation",
+              "changes": [
+                "rating",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 20996,
+          "conversion": 0.4657,
+          "series": [
+            [
+              26,
+              77,
+              77,
+              27
+            ],
+            [
+              95,
+              55,
+              77,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0042",
+        "name": "Coral Alpha 42",
+        "active": true,
+        "metadata": {
+          "region": "north",
+          "category": "glimmer",
+          "rating": 2.02,
+          "tags": [
+            "alpha",
+            "harbor",
+            "violet",
+            "silver"
+          ],
+          "display.name": "alpha coral"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 115,
+            "thresholds": [
+              0.776,
+              0.986,
+              0.392
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-040",
+            "details": {
+              "note": "Glimmer violet observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "archived",
+            "actor": "user-045",
+            "details": {
+              "note": "Cedar teal observation",
+              "changes": [
+                "tags",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "reviewed",
+            "actor": "user-026",
+            "details": {
+              "note": "Breeze amber observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 27428,
+          "conversion": 0.0671,
+          "series": [
+            [
+              44,
+              98,
+              82,
+              5
+            ],
+            [
+              72,
+              96,
+              94,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0043",
+        "name": "Violet Alpha 43",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "echo",
+          "rating": 1.0,
+          "tags": [
+            "glimmer",
+            "harbor",
+            "echo",
+            "teal"
+          ],
+          "display.name": "alpha violet"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 1,
+            "maximum": 360,
+            "thresholds": [
+              0.837,
+              0.831,
+              0.996
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-064",
+            "details": {
+              "note": "Alpha violet observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-058",
+            "details": {
+              "note": "Harbor silver observation",
+              "changes": [
+                "tags",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-025",
+            "details": {
+              "note": "Breeze teal observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 35610,
+          "conversion": 0.2462,
+          "series": [
+            [
+              55,
+              20,
+              18,
+              0
+            ],
+            [
+              3,
+              6,
+              100,
+              98
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0044",
+        "name": "Coral Echo 44",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "delta",
+          "rating": 4.23,
+          "tags": [
+            "breeze",
+            "coral",
+            "teal",
+            "silver"
+          ],
+          "display.name": "echo coral"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 6,
+            "maximum": 133,
+            "thresholds": [
+              0.858,
+              0.684,
+              0.939
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-031",
+            "details": {
+              "note": "Glimmer silver observation",
+              "changes": [
+                "tags",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-085",
+            "details": {
+              "note": "Glimmer teal observation",
+              "changes": [
+                "rating",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-065",
+            "details": {
+              "note": "Harbor coral observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 51207,
+          "conversion": 0.4349,
+          "series": [
+            [
+              37,
+              90,
+              74,
+              72
+            ],
+            [
+              14,
+              28,
+              14,
+              63
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0045",
+        "name": "Amber Delta 45",
+        "active": true,
+        "metadata": {
+          "region": "central",
+          "category": "alpha",
+          "rating": 3.97,
+          "tags": [
+            "silver",
+            "teal",
+            "harbor",
+            "delta"
+          ],
+          "display.name": "delta amber"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 1,
+            "maximum": 365,
+            "thresholds": [
+              0.093,
+              0.948,
+              0.41
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-014",
+            "details": {
+              "note": "Harbor coral observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-020",
+            "details": {
+              "note": "Echo coral observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-029",
+            "details": {
+              "note": "Echo amber observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 39373,
+          "conversion": 0.3145,
+          "series": [
+            [
+              56,
+              54,
+              95,
+              88
+            ],
+            [
+              18,
+              88,
+              93,
+              68
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0046",
+        "name": "Coral Delta 46",
+        "active": true,
+        "metadata": {
+          "region": "east",
+          "category": "breeze",
+          "rating": 3.78,
+          "tags": [
+            "alpha",
+            "fern",
+            "amber",
+            "delta"
+          ],
+          "display.name": "delta coral"
+        },
+        "settings": {
+          "visibility": "private",
+          "notifications": {
+            "email": true,
+            "push": true,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 3,
+            "maximum": 282,
+            "thresholds": [
+              0.086,
+              0.268,
+              0.635
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-027",
+            "details": {
+              "note": "Glimmer teal observation",
+              "changes": [
+                "status",
+                "rating"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-070",
+            "details": {
+              "note": "Glimmer indigo observation",
+              "changes": [
+                "status",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-045",
+            "details": {
+              "note": "Alpha silver observation",
+              "changes": [
+                "status",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 79244,
+          "conversion": 0.1101,
+          "series": [
+            [
+              95,
+              54,
+              23,
+              69
+            ],
+            [
+              59,
+              77,
+              87,
+              60
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0047",
+        "name": "Violet Fern 47",
+        "active": true,
+        "metadata": {
+          "region": "central",
+          "category": "fern",
+          "rating": 4.66,
+          "tags": [
+            "amber",
+            "fern",
+            "silver",
+            "delta"
+          ],
+          "display.name": "fern violet"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": null
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 354,
+            "thresholds": [
+              0.448,
+              0.11,
+              0.907
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-007",
+            "details": {
+              "note": "Glimmer amber observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-056",
+            "details": {
+              "note": "Alpha silver observation",
+              "changes": [
+                "status",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-055",
+            "details": {
+              "note": "Alpha violet observation",
+              "changes": [
+                "settings",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 64558,
+          "conversion": 0.3816,
+          "series": [
+            [
+              50,
+              49,
+              34,
+              81
+            ],
+            [
+              61,
+              43,
+              79,
+              10
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0048",
+        "name": "Teal Alpha 48",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "cedar",
+          "rating": 1.94,
+          "tags": [
+            "indigo",
+            "coral",
+            "echo",
+            "glimmer"
+          ],
+          "display.name": "alpha teal"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": true,
+            "push": false,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 5,
+            "maximum": 215,
+            "thresholds": [
+              0.958,
+              0.714,
+              0.444
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "archived",
+            "actor": "user-041",
+            "details": {
+              "note": "Breeze indigo observation",
+              "changes": [
+                "tags",
+                "name"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "created",
+            "actor": "user-056",
+            "details": {
+              "note": "Cedar teal observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "created",
+            "actor": "user-087",
+            "details": {
+              "note": "Cedar indigo observation",
+              "changes": [
+                "name",
+                "tags"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 92448,
+          "conversion": 0.905,
+          "series": [
+            [
+              68,
+              10,
+              36,
+              55
+            ],
+            [
+              92,
+              17,
+              2,
+              19
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0049",
+        "name": "Coral Cedar 49",
+        "active": true,
+        "metadata": {
+          "region": "south",
+          "category": "alpha",
+          "rating": 4.49,
+          "tags": [
+            "teal",
+            "violet",
+            "indigo",
+            "fern"
+          ],
+          "display.name": "cedar coral"
+        },
+        "settings": {
+          "visibility": "public",
+          "notifications": {
+            "email": false,
+            "push": false,
+            "digest": "weekly"
+          },
+          "limits": {
+            "minimum": 2,
+            "maximum": 283,
+            "thresholds": [
+              0.577,
+              0.312,
+              0.581
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "updated",
+            "actor": "user-046",
+            "details": {
+              "note": "Alpha silver observation",
+              "changes": [
+                "settings",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "reviewed",
+            "actor": "user-038",
+            "details": {
+              "note": "Harbor indigo observation",
+              "changes": [
+                "status",
+                "settings"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "updated",
+            "actor": "user-037",
+            "details": {
+              "note": "Alpha coral observation",
+              "changes": [
+                "settings",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 84820,
+          "conversion": 0.7176,
+          "series": [
+            [
+              88,
+              3,
+              87,
+              56
+            ],
+            [
+              89,
+              65,
+              8,
+              85
+            ]
+          ]
+        }
+      },
+      {
+        "id": "item-0050",
+        "name": "Silver Cedar 50",
+        "active": false,
+        "metadata": {
+          "region": "east",
+          "category": "harbor",
+          "rating": 1.88,
+          "tags": [
+            "indigo",
+            "glimmer",
+            "coral",
+            "harbor"
+          ],
+          "display.name": "cedar silver"
+        },
+        "settings": {
+          "visibility": "team",
+          "notifications": {
+            "email": false,
+            "push": true,
+            "digest": "daily"
+          },
+          "limits": {
+            "minimum": 10,
+            "maximum": 54,
+            "thresholds": [
+              0.085,
+              0.367,
+              0.154
+            ]
+          }
+        },
+        "history": [
+          {
+            "sequence": 1,
+            "event": "created",
+            "actor": "user-076",
+            "details": {
+              "note": "Echo teal observation",
+              "changes": [
+                "name",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 2,
+            "event": "updated",
+            "actor": "user-068",
+            "details": {
+              "note": "Fern amber observation",
+              "changes": [
+                "tags",
+                "status"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event": "archived",
+            "actor": "user-004",
+            "details": {
+              "note": "Echo coral observation",
+              "changes": [
+                "status",
+                "rating"
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "views": 54711,
+          "conversion": 0.059,
+          "series": [
+            [
+              54,
+              5,
+              30,
+              88
+            ],
+            [
+              55,
+              83,
+              28,
+              9
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
