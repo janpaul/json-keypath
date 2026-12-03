@@ -7,6 +7,7 @@ import com.intellij.openapi.actionSystem.ActionUpdateThread
 import com.intellij.openapi.actionSystem.AnAction
 import com.intellij.openapi.actionSystem.AnActionEvent
 import com.intellij.openapi.actionSystem.CommonDataKeys
+import com.intellij.openapi.application.ReadAction
 import com.intellij.openapi.fileEditor.OpenFileDescriptor
 import com.intellij.openapi.progress.ProgressManager
 import com.intellij.openapi.project.DumbService
@@ -19,6 +20,7 @@ import com.intellij.psi.PsiDocumentManager
 import com.intellij.psi.PsiManager
 import com.intellij.psi.search.FilenameIndex
 import com.intellij.psi.search.GlobalSearchScope
+import com.intellij.ui.SimpleListCellRenderer
 import com.intellij.ui.components.JBList
 import com.intellij.ui.components.JBScrollPane
 import com.intellij.ui.components.JBTextField
@@ -29,6 +31,7 @@ import java.awt.event.KeyEvent
 import javax.swing.DefaultListModel
 import javax.swing.JComponent
 import javax.swing.JLabel
+import javax.swing.JList
 import javax.swing.JPanel
 import javax.swing.ListSelectionModel
 import javax.swing.event.DocumentEvent
@@ -61,21 +64,7 @@ class GoToKeypathInAnotherFileAction : AnAction() {
         }
         var files: List<VirtualFile> = emptyList()
         val completed = ProgressManager.getInstance().runProcessWithProgressSynchronously({
-            files = DumbService.getInstance(project).runReadActionInSmartMode<List<VirtualFile>> {
-                val siblings = source.parent?.children?.asSequence()
-                    ?.filter { !it.isDirectory && it.extension.equals("json", ignoreCase = true) }
-                    ?.toList().orEmpty()
-                val indexed = FilenameIndex.getAllFilesByExt(project, "json", GlobalSearchScope.projectScope(project))
-                (siblings + indexed).asSequence()
-                    .filter {
-                        ProgressManager.checkCanceled()
-                        it != source && it.isValid
-                    }
-                    .distinct()
-                    .sortedWith(compareBy<VirtualFile> { it.parent != source.parent }
-                        .thenBy(String.CASE_INSENSITIVE_ORDER) { it.path })
-                    .toList()
-            }
+            files = findTargetJsonFiles(project, source)
         }, "Finding JSON Files", true, project)
         if (!completed || project.isDisposed) return
         if (files.isEmpty()) {
@@ -110,6 +99,26 @@ class GoToKeypathInAnotherFileAction : AnAction() {
     }
 }
 
+internal fun findTargetJsonFiles(project: Project, source: VirtualFile): List<VirtualFile> {
+    val readAction = ReadAction.nonBlocking<List<VirtualFile>> {
+        val siblings = source.parent?.children?.asSequence()
+            ?.filter { !it.isDirectory && it.extension.equals("json", ignoreCase = true) }
+            ?.toList().orEmpty()
+        val indexed = FilenameIndex.getAllFilesByExt(project, "json", GlobalSearchScope.projectScope(project))
+        (siblings + indexed).asSequence()
+            .filter {
+                ProgressManager.checkCanceled()
+                it != source && it.isValid
+            }
+            .distinct()
+            .sortedWith(compareBy<VirtualFile> { it.parent != source.parent }
+                .thenBy(String.CASE_INSENSITIVE_ORDER) { it.path })
+            .toList()
+    }.inSmartMode(project)
+    val indicator = ProgressManager.getInstance().progressIndicator
+    return (if (indicator == null) readAction else readAction.wrapProgress(indicator)).executeSynchronously()
+}
+
 internal class JsonTargetFileDialog(project: Project, private val files: List<VirtualFile>, keypath: String) :
     DialogWrapper(project) {
 
@@ -134,8 +143,10 @@ internal class JsonTargetFileDialog(project: Project, private val files: List<Vi
         top.add(search, BorderLayout.CENTER)
         panel.add(top, BorderLayout.NORTH)
         list.selectionMode = ListSelectionModel.SINGLE_SELECTION
-        list.cellRenderer = com.intellij.ui.SimpleListCellRenderer.create { label, file: VirtualFile, _ ->
-            label.text = file.path
+        list.cellRenderer = object : SimpleListCellRenderer<VirtualFile>() {
+            override fun customize(list: JList<out VirtualFile>, value: VirtualFile, index: Int, selected: Boolean, hasFocus: Boolean) {
+                text = value.path
+            }
         }
         list.addListSelectionListener { isOKActionEnabled = selectedFile != null }
         panel.add(JBScrollPane(list), BorderLayout.CENTER)

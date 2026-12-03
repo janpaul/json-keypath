@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+## [1.1.7] - 2026-12-03
+### Changed
+- Replace a deprecated file-picker renderer factory scheduled for removal
+- Replace deprecated smart-mode read action usage during JSON file search
+- Avoid generating a call to the deprecated status bar presentation overload
+
 ## [1.1.6] - 2026-12-03
 ### Changed
 - Correct Marketplace badge links and clarify navigation and status bar behavior in the documentation

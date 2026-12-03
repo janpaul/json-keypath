@@ -2,8 +2,17 @@ package net.elidon.jsonkeypath
 
 import com.intellij.json.psi.JsonFile
 import com.intellij.openapi.application.ApplicationManager
+import com.intellij.openapi.progress.EmptyProgressIndicator
+import com.intellij.openapi.progress.ProcessCanceledException
+import com.intellij.openapi.progress.ProgressManager
 import com.intellij.openapi.ui.DialogWrapper
+import com.intellij.openapi.vfs.VirtualFile
 import com.intellij.testFramework.fixtures.BasePlatformTestCase
+import java.awt.BorderLayout
+import javax.swing.JLabel
+import javax.swing.JList
+import javax.swing.JPanel
+import javax.swing.JScrollPane
 import javax.swing.JTextField
 
 class JsonCrossFileNavigationTest : BasePlatformTestCase() {
@@ -91,12 +100,42 @@ class JsonCrossFileNavigationTest : BasePlatformTestCase() {
         try {
             assertEquals(first, dialog.selectedFile)
             val search = dialog.preferredFocusedComponent as JTextField
+            val top = search.parent as JPanel
+            val panel = top.parent as JPanel
+            @Suppress("UNCHECKED_CAST")
+            val list = ((panel.layout as BorderLayout).getLayoutComponent(BorderLayout.CENTER) as JScrollPane)
+                .viewport.view as JList<VirtualFile>
+            val rendered = list.cellRenderer.getListCellRendererComponent(list, first, 0, true, true) as JLabel
+            assertEquals(first.path, rendered.text)
             search.text = "other/nl"
             assertEquals(second, dialog.selectedFile)
             search.text = "missing"
             assertNull(dialog.selectedFile)
         } finally {
             dialog.close(DialogWrapper.CANCEL_EXIT_CODE)
+        }
+
+        fun testFileSearchIncludesSiblingsFirstAndExcludesSource() {
+            val source = myFixture.addFileToProject("translations/en.json", "{}").virtualFile
+            val sibling = myFixture.addFileToProject("translations/nl.json", "{}").virtualFile
+            val other = myFixture.addFileToProject("other/fr.json", "{}").virtualFile
+            myFixture.addFileToProject("translations/ignore.txt", "")
+            val files = findTargetJsonFiles(project, source)
+            assertEquals(listOf(sibling, other), files)
+        }
+
+        fun testFileSearchHonorsCancellation() {
+            val source = myFixture.addFileToProject("translations/en.json", "{}").virtualFile
+            val indicator = EmptyProgressIndicator()
+            try {
+                ProgressManager.getInstance().runProcess({
+                    indicator.cancel()
+                    findTargetJsonFiles(project, source)
+                    fail("Expected the file search to be cancelled")
+                }, indicator)
+            } catch (_: ProcessCanceledException) {
+                assertTrue(indicator.isCanceled)
+            }
         }
     }
 }
