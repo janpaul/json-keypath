@@ -30,11 +30,15 @@ class JsonKeypathDialog(
     private val project = editor.project!!
     private val history = KeypathHistory(project)
     private val allKeypaths = collectJsonKeypaths(filevent)
-    private val listModel = DefaultListModel<String>()
+    private val listModel = DefaultListModel<KeypathListItem>()
     private val list = JBList(listModel)
     private val searchField = JBTextField()
 
     data class KeypathEntry(val keypath: String, val offset: Int)
+
+    private data class KeypathListItem(val keypath: String, val fromHistory: Boolean = false) {
+        override fun toString() = if (fromHistory) "▸ $keypath" else keypath
+    }
 
     init {
         title = "Go to JSON Keypath"
@@ -107,20 +111,19 @@ class JsonKeypathDialog(
         listModel.clear()
         if (filter.isEmpty()) {
             // History bovenaan
-            history.getAll().forEach { listModel.addElement("▸ $it") }
+            history.getAll().forEach { listModel.addElement(KeypathListItem(it, fromHistory = true)) }
             // Dan alle keypaden
-            allKeypaths.forEach { listModel.addElement(it.keypath) }
+            allKeypaths.forEach { listModel.addElement(KeypathListItem(it.keypath)) }
         } else {
             allKeypaths
                 .filter { it.keypath.contains(filter, ignoreCase = true) }
-                .forEach { listModel.addElement(it.keypath) }
+                .forEach { listModel.addElement(KeypathListItem(it.keypath)) }
         }
         if (listModel.size() > 0) list.selectedIndex = 0
     }
 
     private fun navigateToSelected() {
-        val selected = list.selectedValue ?: return
-        val keypath = selected.removePrefix("▸ ")
+        val keypath = list.selectedValue?.keypath ?: return
         val entry = allKeypaths.find { it.keypath == keypath } ?: return
         history.add(keypath)
         editor.caretModel.moveToOffset(entry.offset)
@@ -137,15 +140,16 @@ private class JsonKeypathCollector {
 
     fun collect(file: JsonFile): List<JsonKeypathDialog.KeypathEntry> {
         when (val root = file.topLevelValue) {
-            is JsonObject -> collectKeypaths(root, "")
-            is JsonArray -> collectArrayKeypaths(root, "")
+            is JsonObject -> collectKeypaths(root, null)
+            is JsonArray -> collectArrayKeypaths(root, null)
         }
         return keypaths
     }
 
-    private fun collectKeypaths(obj: JsonObject, prefix: String) {
+    private fun collectKeypaths(obj: JsonObject, prefix: String?) {
         for (property in obj.propertyList) {
-            val keypath = if (prefix.isEmpty()) property.name else "$prefix.${property.name}"
+            val name = escapeKeypathSegment(property.name)
+            val keypath = if (prefix == null) name else "$prefix.$name"
             keypaths.add(JsonKeypathDialog.KeypathEntry(keypath, property.textOffset))
             when (val value = property.value) {
                 is JsonObject -> collectKeypaths(value, keypath)
@@ -155,9 +159,9 @@ private class JsonKeypathCollector {
         }
     }
 
-    private fun collectArrayKeypaths(array: JsonArray, prefix: String) {
+    private fun collectArrayKeypaths(array: JsonArray, prefix: String?) {
         array.valueList.forEachIndexed { index, value ->
-            val keypath = if (prefix.isEmpty()) "$index" else "$prefix.$index"
+            val keypath = if (prefix == null) "$index" else "$prefix.$index"
             keypaths.add(JsonKeypathDialog.KeypathEntry(keypath, value.textOffset))
             when (value) {
                 is JsonObject -> collectKeypaths(value, keypath)

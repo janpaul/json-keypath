@@ -120,7 +120,7 @@ class JsonKeypathWidget(private val project: Project) :
         while (current != null && current !is JsonFile) {
             when {
                 current is JsonProperty -> {
-                    parts.add(0, current.name)
+                    parts.add(0, escapeKeypathSegment(current.name))
                     current = current.parent // -> JsonObject
                 }
                 current is JsonValue && current.parent is JsonArray -> {

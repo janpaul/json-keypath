@@ -4,6 +4,13 @@
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-03
+### Added
+- Escape dots and backslashes in property names to distinguish them from keypath separators
+
+### Changed
+- Reset navigation history when upgrading to avoid interpreting older ambiguous keypaths incorrectly
+
 ## [1.1.1] - 2026-12-03
 ### Fixed
 - Show correct status bar keypaths for array elements, including nested arrays and primitive values
