@@ -14,6 +14,7 @@ Navigate to any element in a JSON file using a dot-separated keypath like `foo.b
 ### Features
 
 - **Navigate by keypath** — open the keypath dialog via `Ctrl+Shift+K` (or `Navigate → Go to JSON Keypath`), type a keypath and jump straight to it
+- **Jump between JSON files** — put the caret on a key or value and use `Navigate → Same JSON Keypath in Another File` to find the corresponding path in another file; search project JSON files by name or path, with files in the same directory first. Assign a shortcut in IDE keymap settings if desired
 - **Autocomplete** — the dialog shows all available keypaths in the current file with live filtering as you type
 - **Array support** — navigate into arrays, including nested and top-level arrays, using numeric indices, e.g. `foo.items.0.name`
 - **Keys with dots** — escape dots and backslashes in property names: `first\.name` refers to the key `first.name`, and `a\\b` to the key `a\b`

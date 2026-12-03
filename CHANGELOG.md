@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-03
+### Added
+- Navigate to the same keypath in another JSON file, such as a translation for a different language
+
 ## [1.1.3] - 2026-12-03
 ### Added
 - Copy the selected keypath directly from the navigation dialog

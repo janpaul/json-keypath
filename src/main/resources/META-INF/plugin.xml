@@ -21,6 +21,13 @@
             <add-to-group group-id="GoToMenu" anchor="last"/>
             <keyboard-shortcut keymap="$default" first-keystroke="ctrl shift K"/>
         </action>
+        <action
+                id="JsonKeypath.NavigateInAnotherFile"
+                class="net.elidon.jsonkeypath.GoToKeypathInAnotherFileAction"
+                text="Same JSON Keypath in Another File..."
+                description="Navigate to the current JSON keypath in another file">
+            <add-to-group group-id="GoToMenu" anchor="last"/>
+        </action>
     </actions>
 
     <extensions defaultExtensionNs="com.intellij">

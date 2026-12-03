@@ -1,9 +1,6 @@
 package net.elidon.jsonkeypath
 
-import com.intellij.json.psi.JsonArray
 import com.intellij.json.psi.JsonFile
-import com.intellij.json.psi.JsonProperty
-import com.intellij.json.psi.JsonValue
 import com.intellij.openapi.editor.event.CaretEvent
 import com.intellij.openapi.editor.event.CaretListener
 import com.intellij.openapi.fileEditor.FileEditorManager
@@ -14,7 +11,6 @@ import com.intellij.openapi.wm.StatusBar
 import com.intellij.openapi.wm.StatusBarWidget
 import com.intellij.openapi.wm.StatusBarWidgetFactory
 import com.intellij.psi.PsiDocumentManager
-import com.intellij.psi.PsiElement
 import java.awt.Component
 import java.awt.event.MouseEvent
 
@@ -109,31 +105,7 @@ class JsonKeypathWidget(private val project: Project) :
     }
 
     internal fun resolveKeypath(file: JsonFile, offset: Int): String {
-        val element = file.findElementAt(offset) ?: return ""
-        return buildKeypath(element)
-    }
-
-    private fun buildKeypath(element: PsiElement): String {
-        val parts = mutableListOf<String>()
-        var current: PsiElement? = element
-
-        while (current != null && current !is JsonFile) {
-            when {
-                current is JsonProperty -> {
-                    parts.add(0, escapeKeypathSegment(current.name))
-                    current = current.parent // -> JsonObject
-                }
-                current is JsonValue && current.parent is JsonArray -> {
-                    val array = current.parent as JsonArray
-                    val index = array.valueList.indexOf(current)
-                    if (index >= 0) parts.add(0, index.toString())
-                    current = array
-                }
-                else -> current = current.parent
-            }
-        }
-
-        return parts.joinToString(".")
+        return keypathAt(file, offset)?.let(::formatKeypath) ?: ""
     }
 
     override fun dispose() {
