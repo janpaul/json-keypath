@@ -35,17 +35,16 @@ internal fun formatKeypath(parts: List<KeypathSegment>): String = parts.joinToSt
     }
 }
 
-internal fun findKeypath(file: JsonFile, parts: List<KeypathSegment>): PsiElement? {
-    if (parts.isEmpty()) return null
-    var current: PsiElement = file.topLevelValue ?: return null
+internal data class KeypathMatch(val element: PsiElement, val matchedSegments: Int)
+
+internal fun findKeypath(file: JsonFile, parts: List<KeypathSegment>): KeypathMatch {
+    var closest: PsiElement = file.topLevelValue ?: file
     for ((index, part) in parts.withIndex()) {
-        current = when (part) {
-            is KeypathSegment.Property -> (current as? JsonObject)?.findProperty(part.name) ?: return null
-            is KeypathSegment.Index -> (current as? JsonArray)?.valueList?.getOrNull(part.index) ?: return null
-        }
-        if (index < parts.lastIndex) {
-            current = (current as? JsonProperty)?.value ?: current
-        }
+        val container = if (closest is JsonProperty) closest.value else closest
+        closest = when (part) {
+            is KeypathSegment.Property -> (container as? JsonObject)?.findProperty(part.name)
+            is KeypathSegment.Index -> (container as? JsonArray)?.valueList?.getOrNull(part.index)
+        } ?: return KeypathMatch(closest, index)
     }
-    return current
+    return KeypathMatch(closest, parts.size)
 }

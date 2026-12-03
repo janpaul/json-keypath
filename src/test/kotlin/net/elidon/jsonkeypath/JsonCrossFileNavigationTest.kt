@@ -18,7 +18,9 @@ class JsonCrossFileNavigationTest : BasePlatformTestCase() {
         fun check(sourceToken: String, expectedPath: String, targetToken: String) {
             val path = keypathAt(source, source.text.indexOf(sourceToken))!!
             assertEquals(expectedPath, formatKeypath(path))
-            assertEquals(target.text.indexOf(targetToken), findKeypath(target, path)?.textOffset)
+            val match = findKeypath(target, path)
+            assertEquals(path.size, match.matchedSegments)
+            assertEquals(target.text.indexOf(targetToken), match.element.textOffset)
         }
         check("\"English\"", """a\.b.0.name""", """"name": "Nederlands"""")
         check("\"Other\"", """a\.b.1.name""", """"name": "Anders"""")
@@ -31,11 +33,15 @@ class JsonCrossFileNavigationTest : BasePlatformTestCase() {
         val target = myFixture.configureByText("nl.json", """{"": {"a\\b": [3]}, "array": {"0": 9}}""") as JsonFile
         val first = keypathAt(source, source.text.indexOf("[1"))!!
         assertEquals(""".a\\b""", formatKeypath(first))
-        assertNotNull(findKeypath(target, first))
+        assertEquals(first.size, findKeypath(target, first).matchedSegments)
         val second = keypathAt(source, source.text.indexOf("2]"))!!
-        assertNull(findKeypath(target, second))
+        val arrayParent = findKeypath(target, second)
+        assertEquals(second.size - 1, arrayParent.matchedSegments)
+        assertEquals(""""a\\b": [3]""", arrayParent.element.text)
         val index = keypathAt(source, source.text.indexOf("[0") + 1)!!
-        assertNull(findKeypath(target, index))
+        val typeMismatch = findKeypath(target, index)
+        assertEquals(1, typeMismatch.matchedSegments)
+        assertEquals(""""array": {"0": 9}""", typeMismatch.element.text)
         assertNull(keypathAt(source, source.text.indexOf("{")))
     }
 
@@ -50,7 +56,32 @@ class JsonCrossFileNavigationTest : BasePlatformTestCase() {
         }
         com.intellij.psi.PsiDocumentManager.getInstance(project).commitAllDocuments()
         val match = findKeypath(target, path)
-        assertEquals(""""title": "Salut"""", match?.text)
+        assertEquals(""""title": "Salut"""", match.element.text)
+    }
+
+    fun testClosestParentAndRootFallback() {
+        val source = myFixture.configureByText(
+            "en.json", """{"a.b": [{"child": {"leaf": 1}}], "missing": 2}"""
+        ) as JsonFile
+        val target = myFixture.configureByText(
+            "nl.json", """{"a.b": [{"child": "text"}]}"""
+        ) as JsonFile
+        val nested = keypathAt(source, source.text.indexOf("1"))!!
+        val match = findKeypath(target, nested)
+        assertEquals(3, match.matchedSegments)
+        assertEquals(""""child": "text"""", match.element.text)
+        assertEquals("""a\.b.0.child""", formatKeypath(nested.take(match.matchedSegments)))
+
+        val missing = keypathAt(source, source.text.indexOf("\"missing\""))!!
+        val root = findKeypath(target, missing)
+        assertEquals(0, root.matchedSegments)
+        assertEquals(target.topLevelValue, root.element)
+
+        val empty = myFixture.configureByText("empty.json", "") as JsonFile
+        val emptyMatch = findKeypath(empty, missing)
+        assertEquals(0, emptyMatch.matchedSegments)
+        assertEquals(empty, emptyMatch.element)
+        assertEquals(0, emptyMatch.element.textOffset)
     }
 
     fun testFilePickerFiltersAndDisablesEmptySelection() {

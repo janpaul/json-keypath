@@ -1,6 +1,8 @@
 package net.elidon.jsonkeypath
 
 import com.intellij.json.psi.JsonFile
+import com.intellij.notification.NotificationGroupManager
+import com.intellij.notification.NotificationType
 import com.intellij.openapi.actionSystem.ActionUpdateThread
 import com.intellij.openapi.actionSystem.AnAction
 import com.intellij.openapi.actionSystem.AnActionEvent
@@ -11,6 +13,7 @@ import com.intellij.openapi.project.DumbService
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.ui.DialogWrapper
 import com.intellij.openapi.ui.Messages
+import com.intellij.openapi.util.text.StringUtil
 import com.intellij.openapi.vfs.VirtualFile
 import com.intellij.psi.PsiDocumentManager
 import com.intellij.psi.PsiManager
@@ -89,11 +92,21 @@ class GoToKeypathInAnotherFileAction : AnAction() {
             return
         }
         val match = findKeypath(targetFile, path)
-        if (match == null) {
-            Messages.showInfoMessage(project, "Keypath ${formatKeypath(path)} was not found in ${target.name}.", "Same JSON Keypath")
-            return
+        OpenFileDescriptor(project, target, match.element.textOffset).navigate(true)
+        if (match.matchedSegments < path.size) {
+            val requested = StringUtil.escapeXmlEntities(formatKeypath(path))
+            val fileName = StringUtil.escapeXmlEntities(target.name)
+            val destination = if (match.matchedSegments == 0) {
+                "the root"
+            } else {
+                "the closest parent <code>${StringUtil.escapeXmlEntities(formatKeypath(path.take(match.matchedSegments)))}</code>"
+            }
+            NotificationGroupManager.getInstance().getNotificationGroup("JSON Keypath")
+                .createNotification(
+                    "Keypath <code>$requested</code> was not found in $fileName. Navigated to $destination.",
+                    NotificationType.INFORMATION
+                ).notify(project)
         }
-        OpenFileDescriptor(project, target, match.textOffset).navigate(true)
     }
 }
 

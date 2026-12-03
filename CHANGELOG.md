@@ -4,6 +4,9 @@
 
 ## [Unreleased]
 
+### Added
+- Navigate to the closest existing parent when a keypath is missing in the target JSON file
+
 ## [1.1.4] - 2026-12-03
 ### Added
 - Navigate to the same keypath in another JSON file, such as a translation for a different language
