@@ -4,6 +4,11 @@
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-03
+### Fixed
+- Show correct status bar keypaths for array elements, including nested arrays and primitive values
+- Allow navigation through top-level JSON arrays
+
 ## [1.1.0] - 2026-12-03
 ### Changed
 - Updated the minimum supported IntelliJ Platform version to 2026.3

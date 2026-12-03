@@ -2,8 +2,8 @@ package net.elidon.jsonkeypath
 
 import com.intellij.json.psi.JsonArray
 import com.intellij.json.psi.JsonFile
-import com.intellij.json.psi.JsonObject
 import com.intellij.json.psi.JsonProperty
+import com.intellij.json.psi.JsonValue
 import com.intellij.openapi.editor.event.CaretEvent
 import com.intellij.openapi.editor.event.CaretListener
 import com.intellij.openapi.fileEditor.FileEditorManager
@@ -15,7 +15,6 @@ import com.intellij.openapi.wm.StatusBarWidget
 import com.intellij.openapi.wm.StatusBarWidgetFactory
 import com.intellij.psi.PsiDocumentManager
 import com.intellij.psi.PsiElement
-import com.intellij.psi.util.parentOfType
 import java.awt.Component
 import java.awt.event.MouseEvent
 
@@ -109,7 +108,7 @@ class JsonKeypathWidget(private val project: Project) :
         statusBar?.updateWidget(ID())
     }
 
-    private fun resolveKeypath(file: JsonFile, offset: Int): String {
+    internal fun resolveKeypath(file: JsonFile, offset: Int): String {
         val element = file.findElementAt(offset) ?: return ""
         return buildKeypath(element)
     }
@@ -124,11 +123,11 @@ class JsonKeypathWidget(private val project: Project) :
                     parts.add(0, current.name)
                     current = current.parent // -> JsonObject
                 }
-                current is JsonObject && current.parent is JsonArray -> {
+                current is JsonValue && current.parent is JsonArray -> {
                     val array = current.parent as JsonArray
                     val index = array.valueList.indexOf(current)
                     if (index >= 0) parts.add(0, index.toString())
-                    current = array.parent // -> JsonProperty
+                    current = array
                 }
                 else -> current = current.parent
             }
